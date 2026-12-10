@@ -1,4 +1,4 @@
-##Portfólio Profissional | Janaine Meira, PMP®
+# Portfólio Profissional | Janaine Meira, PMP® #
 
 Portfólio online desenvolvido em página única (single-page) com estética de Atlas Arquitetônico / Blueprint, reunindo minha trajetória em Gestão de Projetos, Portfólio (PMO), Governança, Dados e Inteligência Artificial.
 
