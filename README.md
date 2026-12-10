@@ -4,11 +4,11 @@ Portfólio online desenvolvido em página única (single-page) com estética de 
 
 Acesso ao portfólio: https://janainems.github.io (após ativar o GitHub Pages)
 
-Sobre o Projeto
+## Sobre o Projeto ##
 
 Este portfólio foi estruturado para apresentar experiências, projetos de alta complexidade, certificações e liderança comunitária de forma clara, interativa e acessível, sem depender de frameworks pesados ou etapas de build. Todo o site roda a partir de um único arquivo HTML com modo claro como padrão e opção de alternância para modo escuro.
 
-Principais Recursos
+## Principais Recursos ##
 
 Radar Interativo de Competências (SVG): gráfico clicável no topo da página com evidências práticas em 5 frentes (PMO & Portfólio, IA & PD&I, BI & Dados, Produto PSPO e Governança).
 
@@ -24,7 +24,7 @@ Acervo de Credenciais e Insights: filtros por categoria (Certificações, Forma�
 
 SEO e Semântica: estrutura com tags HTML5 semânticas (<header>, <main>, <section>, <article>, <footer>), meta tags Open Graph e dados estruturados em JSON-LD (Schema.org/Person).
 
-Tecnologias Utilizadas
+## Tecnologias Utilizadas ##
 
 HTML5 (semântico e acessível)
 
@@ -34,14 +34,14 @@ JavaScript (Vanilla JS) para filtros dinâmicos, busca rápida, modais, mapa de 
 
 Google Fonts: Space Grotesk, Newsreader e IBM Plex Mono
 
-Estrutura do Repositório
+## Estrutura do Repositório ##
 
 .
 ├── index.html      # Código completo do portfólio (HTML, CSS e JS em arquivo único)
 └── README.md       # Documentação do projeto
 
 
-Como Publicar no GitHub Pages
+## Como Publicar no GitHub Pages ##
 
 Renomeie o arquivo do portfólio (portfolio_janaine_meira_blueprint.html) para index.html.
 
@@ -55,17 +55,17 @@ Em Build and deployment, selecione Deploy from a branch, escolha a branch main e
 
 Em alguns instantes, o portfólio estará publicado em https://janainems.github.io.
 
-Como Personalizar
+## Como Personalizar ##
 
 Foto de perfil: substitua a URL do atributo src na tag <img> da seção #sobre pelo caminho da sua foto (por exemplo, ./assets/foto-perfil.jpg).
 
 Projetos, Estações e Credenciais: todo o conteúdo fica centralizado nos arrays RADAR_DATA, STATIONS, PROJECTS e CREDENTIALS dentro da tag <script> no final do index.html, facilitando atualizações rápidas.
 
-Nota de Transparência
+## Nota de Transparência ##
 
 A participação no Programa Embaixadores Estudantis do Google 2026 (realizado pelo Google em parceria com o Amplifica) é registrada neste portfólio de forma transparente como atuação voluntária e educacional, sem vínculo empregatício com o Google ou com o Amplifica.
 
-Contato
+## Contato ##
 
 LinkedIn: linkedin.com/in/jana-meira
 
